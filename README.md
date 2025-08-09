@@ -1,22 +1,16 @@
 <h1 align="center">Hi 👋, I'm Tharani Dananjana</h1>
 <h3 align="center">A passionate frontend developer</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tharanidananjana&label=Profile%20views&color=0e75b6&style=flat" alt="tharanidananjana" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=tharanidananjana" alt="tharanidananjana" />
-  </a>
-</p>
-
 <p align="center">🌱 I’m currently learning <strong>SLIATE, Galle</strong></p>
 <p align="center">📫 How to reach me <strong>tharanidhananjana@gmail.com</strong></p>
 
 <h3 align="center">Connect with me:</h3>
 <p align="center">
   <!-- Add your social links/icons here -->
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tharanidananjana&label=Profile%20views&color=0e75b6&style=flat" alt="tharanidananjana" />
 </p>
 
 <h3 align="center">Languages and Tools:</h3>
@@ -46,6 +40,14 @@
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="TharaniDananjana" />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=tharanidananjana" alt="tharanidananjana" />
+  </a>
+</p>
+
+
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tharanidananjana&show_icons=true&locale=en&layout=compact" alt="top languages" />
